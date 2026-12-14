@@ -1,0 +1,38 @@
+name: Wijzigingsverzoek
+description: Vraag een aanpassing of nieuwe functie aan in dit artefact
+title: "[Wens] "
+labels: ["wens"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bedankt voor je verzoek! Zet hier **geen vertrouwelijke gegevens** in (geen klant- of persoonsgegevens).
+  - type: textarea
+    id: wat
+    attributes:
+      label: Wat wil je dat er verandert?
+      description: Beschrijf zo concreet mogelijk wat je anders of nieuw wilt zien.
+    validations:
+      required: true
+  - type: textarea
+    id: waarom
+    attributes:
+      label: Waarom is dit nodig?
+      description: Welk probleem lost het op, of wat levert het op?
+    validations:
+      required: true
+  - type: dropdown
+    id: urgentie
+    attributes:
+      label: Hoe dringend is het?
+      options:
+        - Kan wachten
+        - Graag binnen een paar weken
+        - Dringend (deze week)
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Verder nog iets?
+      description: Voorbeelden, schermafbeeldingen of links (zonder vertrouwelijke inhoud).

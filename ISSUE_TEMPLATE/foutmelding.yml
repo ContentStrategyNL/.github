@@ -1,0 +1,40 @@
+name: Foutmelding
+description: Meld iets dat niet (goed) werkt in dit artefact
+title: "[Fout] "
+labels: ["fout"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bedankt voor je melding! Zet hier **geen vertrouwelijke gegevens** in (geen klant- of persoonsgegevens).
+  - type: textarea
+    id: wat-ging-mis
+    attributes:
+      label: Wat gaat er mis?
+    validations:
+      required: true
+  - type: textarea
+    id: stappen
+    attributes:
+      label: Hoe kunnen we het nazien?
+      description: Wat deed je precies voordat het misging?
+      placeholder: |
+        1. Ik opende ...
+        2. Ik klikte op ...
+        3. Toen zag ik ...
+    validations:
+      required: true
+  - type: textarea
+    id: verwacht
+    attributes:
+      label: Wat had je verwacht?
+  - type: input
+    id: omgeving
+    attributes:
+      label: Waar gebruikte je het?
+      placeholder: "Bijv. Claude in Edge, Claude-desktopapp, mobiel"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Schermafbeelding of extra informatie
+      description: Alleen zonder vertrouwelijke inhoud.
